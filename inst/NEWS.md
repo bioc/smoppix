@@ -180,3 +180,7 @@
 # 1.5.4
 
  - Cleaning code with the help of the goodpractice suggestions
+
+# 1.6.1
+
+ - Bug fix to subtract 0.5 from PI in linear models also for fixed effects models
