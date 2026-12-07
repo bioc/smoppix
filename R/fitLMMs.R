@@ -266,7 +266,7 @@ fitSingleLmmModel <- function(ff, y, Control, Terms, modMat, MM, Assign, weights
     # Switch to fixed effects model when fit failed or fixed effects model required
     if (!MM || inherits(mod, "try-error")) {
         mod <- lm_from_wfit(lm.wfit(y = y - 0.5, x = modMat, w = weights),
-            y = y,
+            y = y - 0.5,
             Assign = Assign, Terms = Terms
         )
     }
